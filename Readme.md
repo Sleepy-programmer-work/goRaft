@@ -1,6 +1,6 @@
 # goRaft - Distributed Key-Value Store
 
-goRaft is a practical implementation of the Raft consensus algorithm in Go, featuring a distributed Key-Value store over an HTTP API. It supports clustering, dynamic membership, and leader election.
+goRaft is a practical implementation of the Raft consensus algorithm in Go, featuring a distributed Key-Value store over an HTTP API. At its core, it leverages the production-ready `go.etcd.io/raft/v3` library (the same consensus engine used by etcd) for reliable state replication. It supports clustering, dynamic membership, and leader election.
 
 ## Features Supported
 - **Key-Value HTTP API**: `PUT`, `GET`, and `DELETE` operations on keys (`/kv` and `/kv/{key}`).
