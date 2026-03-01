@@ -1,0 +1,30 @@
+Starting benchmark for PUT with 1000 requests and concurrency 10
+
+--- Benchmark Results ---
+Operation:     PUT
+Total Requests:1000
+Concurrency:   10
+Successes:     1000
+Failures:      0
+Total Time:    1.83 seconds
+Throughput:    546.15 req/s
+Avg Latency:   16.64 ms
+Min Latency:   4.31 ms
+Max Latency:   38.38 ms
+-------------------------
+
+Starting benchmark for GET with 1000 requests and concurrency 10
+
+--- Benchmark Results ---
+Operation:     GET
+Total Requests:1000
+Concurrency:   10
+Successes:     958
+Failures:      42
+Total Time:    1.55 seconds
+Throughput:    644.47 req/s
+Avg Latency:   14.34 ms
+Min Latency:   5.88 ms
+Max Latency:   33.24 ms
+-------------------------
+

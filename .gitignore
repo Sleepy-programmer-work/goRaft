@@ -1,0 +1,6 @@
+.idea
+venv/
+snapshots/
+persistent-store/
+data/
+applogs/

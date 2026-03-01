@@ -1,0 +1,20 @@
+Testing Basic KV Operations...
+Node http://localhost:2379 got exception: HTTPConnectionPool(host='localhost', port=2379): Read timed out. (read timeout=2)
+Node http://localhost:2381 got exception: HTTPConnectionPool(host='localhost', port=2381): Read timed out. (read timeout=2)
+Node http://localhost:2383 got exception: HTTPConnectionPool(host='localhost', port=2383): Read timed out. (read timeout=2)
+ - PUT failed
+Node http://localhost:2379 got exception: HTTPConnectionPool(host='localhost', port=2379): Read timed out. (read timeout=2)
+ - GET successful
+ - DELETE successful
+Node http://localhost:2379 got exception: HTTPConnectionPool(host='localhost', port=2379): Read timed out. (read timeout=2)
+ - GET after DELETE failed (Key still exists! Shortcoming in system)
+Basic KV Operations Test Complete!
+
+Testing Dynamic Membership...
+ - Starting member4...
+ - ADD node 4 successful
+ - PUT successful after adding member4
+ - REMOVE node 4 successful
+Dynamic Membership Test Complete!
+
+All functional tests passed successfully!
